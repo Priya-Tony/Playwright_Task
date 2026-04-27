@@ -1,0 +1,23 @@
+What is Locator?
+
+to identify the web element in to the webpage
+
+
+1) Basic locator  --> xpath, css
+2) Byid
+3) Byclass
+4) ByTagname
+5) By Attribute
+6) By Text
+7) By Role
+8) By Label
+9) By Placeholder
+10) BY Alt Text
+11) By title
+12) By Testid
+13) nth() method
+14) first() and last()
+15) filter()
+16) chained locator
+
+

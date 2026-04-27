@@ -1,0 +1,9 @@
+
+    page.locator("//input[@placeholder='Enter Your Name']").fill("Priya")
+    page.on("dialog", lambda dialog: dialog.accept())
+    time.sleep(2)
+    page.click("#alertbtn")
+
+    # page.on(dialog.accept()
+    time.sleep(2)
+

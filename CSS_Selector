@@ -1,0 +1,34 @@
+Css Selector:
+
+ID
+tagname#id or #id
+
+CLASS:
+tagname.classname or .classname
+
+
+Attribute:
+============
+
+tagname[attribute='value'] or [attribute='value']
+
+a[data-target="#exampleModal"] or [data-target="#exampleModal"]
+
+
+stratswiht:
+tagname[attribute^='startingvalue']
+a[data-target^="#ex"]
+
+
+contains:
+tagname[attribute*='partialvalue']
+
+
+
+nth:
+
+nth-child()
+nth-of-type()
+nth
+first
+last

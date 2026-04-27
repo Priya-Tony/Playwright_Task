@@ -1,0 +1,60 @@
+
+x- path one of the locator
+1) Relative xpath
+2) Absolute xpath
+
+Relative xpath:
+================
+1) single attribute
+2) multiple attribute
+3) text() function
+4) contains() function (text(), attribute)
+5) starts-with() function (text(), attribute)
+6) normalize-space xpath
+
+1) single attribute
+sy: //tagname[@attribute='value']
+//input[@id='email']
+//input[@name='email']
+//input[@data-testid='royal-email']
+
+2) multiple attribute
+SY: //tagname[@attribute='value'][@atribute='value'][@attribute='value']
+ex:
+
+3) text() function
+sy: //tagname[text()='value']
+//td[text()='Text Input Field:']
+
+
+4) contains() text:
+sy: //tagname[contains(text(),'value')]
+
+
+5) starts-with() text:
+sy: //tagname[starts-with(text(),'starting value')]
+//td[starts-with(text(),'Pr')]
+
+
+6) contains attribute:
+
+sy: //tagname[contains(@attribute , 'partial value')]
+Eg: //input[starts-with(@name,'name')]
+
+7) starts-with attribute:
+
+sy: //tagname[starts-with(@attribute, 'starting_value')]
+Eg: //input[contains(@name,'firm_pass')]
+
+8) Normalize-space xpath:
+sy: //tagname[normalize-space(text()='value')]
+eg: //button[normalize-space(text()='Login')]
+
+
+Absolute xpath:
+===============
+
+
+
+
+
