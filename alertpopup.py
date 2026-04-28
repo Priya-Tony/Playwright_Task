@@ -9,6 +9,8 @@ with sync_playwright() as p:
 
     page.goto("https://www.rediff.com")
 
+    print(page.title())
+
     page.get_by_title("Already a user? Sign in").click()
 
     page.on("dialog", lambda dialog: dialog.accept())
